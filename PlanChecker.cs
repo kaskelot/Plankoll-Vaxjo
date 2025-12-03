@@ -36,7 +36,7 @@ namespace VMS.TPS
 
             if (errMessage == string.Empty)
             {
-                MessageBox.Show("Alla checkar OK!");
+                MessageBox.Show("Alla checkar OK! Jippi doo!");
             }
             else
             {
