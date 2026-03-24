@@ -52,9 +52,11 @@ namespace VMS.TPS
         // KONSTANTER
         // ═══════════════════════════════════════════════
 
+        //För att komma åt via SQL
         private static string _sqlConnString = null;
         const string SQL_CONN_FILE =
-            @"\\ltg\grupp\LSV\Vaxjo\Mft\MF\1. Strålterapi\6. Mjukvaror\MIQA\Scripting\aria_account_info_tbox.txt";
+            @"\\ltg\grupp\LSV\Vaxjo\Mft\MF\1. Strålterapi\6. Mjukvaror\MIQA\Scripting\aria_account_info_tbox.txt"; //Textfil med texten: Data Source=[namnet på Ariaservern];Initial Catalog=VARIAN;User ID=[Anvnamn];Password=[Lösen];
+
         const double LATERAL_THRESHOLD_CM = 3.0;
 
         private Window hostWindow;
